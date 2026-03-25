@@ -1,0 +1,7 @@
+{
+  "name": "SmartColor Studio",
+  "description": "Professional AI-driven coloring book generation platform with interactive line-art borders and full layout control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
